@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.David-IChunLin/happycluster-jobs",
+  "title": "HappyCluster Architecture Jobs",
+  "description": "Live architecture & BIM studio jobs matched to built portfolios and salary data \u2014 zero API key.",
+  "websiteUrl": "https://www.happycluster.xyz/developers",
+  "repository": {
+    "url": "https://github.com/David-IChunLin/happycluster-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.happycluster.xyz/api/mcp"
+    }
+  ]
+}
