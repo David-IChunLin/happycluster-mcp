@@ -8,11 +8,28 @@
     "url": "https://github.com/David-IChunLin/happycluster-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://www.happycluster.xyz/api/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://www.happycluster.xyz/apple-icon",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://www.happycluster.xyz/logo-white.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ],
+      "theme": "dark"
     }
   ]
 }
