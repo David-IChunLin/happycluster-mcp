@@ -1,5 +1,9 @@
 # HappyCluster Architecture Jobs MCP (`happycluster-jobs-mcp`)
 
+[![HappyCluster MCP connector](https://glama.ai/mcp/connectors/io.github.David-IChunLin/happycluster-jobs/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.David-IChunLin/happycluster-jobs)
+
+> **Try it live in your browser (zero install):** [mcptry.com Playground](https://mcptry.com/servers/io.github.David-IChunLin/happycluster-jobs) · [Glama Connector](https://glama.ai/mcp/connectors/io.github.David-IChunLin/happycluster-jobs)
+
 Free, zero-API-key **Model Context Protocol (MCP)** remote server connecting Claude, Cursor, ChatGPT, and custom AI agents directly to **live architecture, interior design, and BIM job openings** grounded in **4,000+ built studio portfolios** and **49,000+ salary benchmarks** on [HappyCluster](https://www.happycluster.xyz/developers).
 
 - **Remote Endpoint:** `https://www.happycluster.xyz/api/mcp`
