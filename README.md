@@ -107,6 +107,7 @@ Every hit cites canonical HappyCluster links (`studioUrl` at `/firms/{slug}`, `r
 - **Messy (private visual memory for AI agents):** https://www.happycluster.xyz/products/brain
 - **Architecture Studio Directory (4,000+ studios):** https://www.happycluster.xyz/firms
 - **49,000+ Hiring & Salary Benchmark Briefing:** https://www.happycluster.xyz/data
+- **Open Benchmark Dataset (CC-BY 4.0 CSVs):** https://github.com/David-IChunLin/happycluster-architecture-hiring-data · https://www.happycluster.xyz/data#open-dataset
 
 ## License
 
